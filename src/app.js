@@ -8,6 +8,7 @@ const blogRoutes = require('./routes/blogRoutes');
 const serviceRoutes = require('./routes/serviceRoutes');
 const vastuRoutes = require('./routes/vastuRoutes');
 const uploadRoutes = require('./routes/uploadRoutes');
+const bookingRoutes = require('./routes/bookingRoutes');
 
 function createApp() {
   const app = express();
@@ -51,6 +52,7 @@ function createApp() {
   app.use('/api/services', serviceRoutes);
   app.use('/api/vastu', vastuRoutes);
   app.use('/api/upload', uploadRoutes);
+  app.use('/api/bookings', bookingRoutes);
 
   // 404 handler
   app.use((_req, res) => {
